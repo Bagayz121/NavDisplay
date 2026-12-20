@@ -37,14 +37,19 @@ app/src/main/java/com/example/lab11/
 
 В `gradle/libs.versions.toml` добавлены:
 
-- `androidx.navigation3:navigation3-runtime:1.0.0-alpha05`
-- `androidx.navigation3:navigation3-ui:1.0.0-alpha05`
+- `androidx.navigation3:navigation3-runtime:1.0.0`
+- `androidx.navigation3:navigation3-ui:1.0.0`
 - `kotlinx-serialization-core:1.9.0`
 - `kotlinx-serialization-json:1.9.0`
 - плагин `org.jetbrains.kotlin.plugin.serialization` версии `2.2.10`
   (в проекте используется Kotlin `2.2.10`).
 
 `compileSdk` в проекте уже равен 37, что выше требуемого в лабораторной 36.
+
+Версия Navigation 3 обновлена с `1.0.0-alpha05` до стабильной `1.0.0`:
+`alpha05` была собрана против `navigationevent-compose:1.0.0-alpha04` и на
+устройстве падала с `NoSuchMethodError` в `NavigationEventHandlerKt`, так как
+`navigationevent-compose` разрешалась в версию `1.0.0`.
 
 ## Как проверить
 
