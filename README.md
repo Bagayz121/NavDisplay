@@ -1,6 +1,6 @@
 # lab11 — Navigation 3 & NavDisplay
 
-Лабораторная работа №9 «Navigation 3 and NavDisplay»: навигация между тремя
+Лабораторная работа №11 «Navigation 3 and NavDisplay»: навигация между тремя
 экранами в одном Activity с помощью `NavDisplay`, сериализуемых ключей
 навигации и стека возврата.
 
